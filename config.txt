@@ -1,1 +1,6 @@
 nothing to do just chilling my life
+<<<<<<< HEAD>>>>>>>>>>>>>>
+=======
+unfinished_setting=true
+app_env=staging
+>>>>>>> feature
